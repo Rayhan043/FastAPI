@@ -1,0 +1,95 @@
+{
+    "S001": {
+        "name": "Rahim Uddin",
+        "age": 15,
+        "class": 9,
+        "roll": 99,
+        "Math marks": 85,
+        "English marks": 78,
+        "Science marks": 90,
+        "phone": "01710000001"
+    },
+    "S004": {
+        "name": "Nusrat Jahan",
+        "age": 13,
+        "student_class": 7,
+        "roll": 4,
+        "Math marks": 95,
+        "English marks": 91,
+        "Science marks": 89,
+        "phone": "01710000004"
+    },
+    "S005": {
+        "name": "Sakib Ahmed",
+        "age": 0,
+        "student_class": 0,
+        "roll": 0,
+        "Math marks": 68,
+        "English marks": 72,
+        "Science marks": 70,
+        "phone": "string",
+        "Math_marks": 0,
+        "English_marks": 0,
+        "Science_marks": 0
+    },
+    "S006": {
+        "name": "Mahin Islam",
+        "age": 15,
+        "student_class": 9,
+        "roll": 6,
+        "Math marks": 88,
+        "English marks": 80,
+        "Science marks": 92,
+        "phone": "01710000006"
+    },
+    "S007": {
+        "name": "Imran Hossain",
+        "age": 16,
+        "student_class": 10,
+        "roll": 7,
+        "Math marks": 79,
+        "English marks": 73,
+        "Science marks": 75,
+        "phone": "01710000007"
+    },
+    "S008": {
+        "name": "Fatema Akter",
+        "age": 13,
+        "student_class": 7,
+        "roll": 8,
+        "Math marks": 91,
+        "English marks": 87,
+        "Science marks": 93,
+        "phone": "01710000008"
+    },
+    "S009": {
+        "name": "Rafiul Islam",
+        "age": 15,
+        "student_class": 9,
+        "roll": 9,
+        "Math marks": 76,
+        "English marks": 80,
+        "Science marks": 74,
+        "phone": "01710000009"
+    },
+    "S010": {
+        "name": "Tania Sultana",
+        "age": 39,
+        "student_class": 8,
+        "roll": 10,
+        "Math marks": 89,
+        "English marks": 92,
+        "Science marks": 90,
+        "phone": "01710000010"
+    },
+    "S099": {
+        "name": "Nisha",
+        "age": 18,
+        "student_class": 12,
+        "roll": 1,
+        "Math_marks": 90,
+        "English_marks": 89,
+        "Science_marks": 95,
+        "phone": "01700000000"
+    }
+}
